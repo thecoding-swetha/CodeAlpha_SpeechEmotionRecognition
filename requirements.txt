@@ -1,0 +1,8 @@
+numpy
+librosa
+soundfile
+streamlit
+tensorflow
+matplotlib
+scikit-learn
+pandas
